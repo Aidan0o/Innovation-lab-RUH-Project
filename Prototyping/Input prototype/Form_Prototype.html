@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="Java.js" defer></script>
+</head>
+<body>
+    <h1>prototype</h1>
+    <section id="entery"><!--liberal usage of ids in the HTML makes it easier to change as much of the content as needed after user inputs-->
+        <p id="test">Input</p>
+        <section id="entry1">
+            <label for="E1">Answer:</label><!--Labels are stuck to their associated input boxes, meaning they can difficult to style but are unlikely to break-->
+            <input type="text" name="E1" id="E1" required><br><br><!--theoretically required would make entering data into the field required but it wouldn't work in testing-->
+        </section>
+        <section id="entry2">
+            <label for="E2">Answer:</label>
+            <input type="text" name="E2" id="E2" required><br><br><!--Different code would likely be needed to make a multiple-choice input-->
+        </section>
+        <input type="submit" value="Submit" id="Submit">
+    </section>
+</body>
